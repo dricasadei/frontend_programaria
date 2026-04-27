@@ -14,7 +14,7 @@ export function Content() {
   const [citacao, setCitacao] = useState('')
   const [imagem, setImagem] = useState('')
   const [success, setSuccess] = useState(false)
-  const baseURL = 'https://servidor-node-js-fayw.onrender.commulheres'
+  const baseURL = 'https://servidor-node-js-fayw.onrender.com/mulheres'
 
   useEffect(() => {
     async function getData() {
